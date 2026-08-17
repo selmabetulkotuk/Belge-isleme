@@ -1,0 +1,13 @@
+venv/
+temp_uploads/
+data/kuyruk_ciktilari/
+__pycache__/
+*.pyc
+data/onbellek/ocr_sonuclari.json
+# Test belgeleri ve loglar
+*.pdf
+*.png
+*.jpg
+*.log
+rapor_ciktilari/
+data/raw_files/
